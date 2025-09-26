@@ -1,4 +1,4 @@
 <?php
-header("Location: https://26472035e5f9.ngrok.app/personas/");
+header("Location: https://whassapiconfima2025.vercel.app");
 exit();
 ?>
